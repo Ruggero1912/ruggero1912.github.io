@@ -4,7 +4,7 @@ title: "What Really Matters in Zero-Shot Image Captioning?"
 tags: captioning, zero-shot captioning, CLIP, modality gap, multimodal alignment
 categories: Computer Vision, Research
 author: G. Pacini et al.
-image: /assets/images/publications/aligncap.png
+image: /assets/images/publications/AlignCap.png
 website: https://paciosoft.com/AlignCap/
 date: 2026-11-01
 date_display: November 2026

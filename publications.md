@@ -13,12 +13,12 @@
         <div>
           <a class="post-title h-entry u-url" href="{% if post.website %}{{post.website}}{% else %}{{ post.url }}{% endif %}">{{ post.title }}</a>
           <br/>
-        <span class="post-meta"> <span>{{ post.date | date: "%-d %B %Y" }}</span>
+        <span class="post-meta"> <span>{% if post.date_display %}{{ post.date_display }}{% else %}{{ post.date | date: "%-d %B %Y" }}{% endif %}</span>
          |
           {% if post.published_at %}
             published at {{ post.published_at }}
-          {% endif %}
          |
+          {% endif %}
           {% if post.author %}
           {{ post.author }}
           {% else %}

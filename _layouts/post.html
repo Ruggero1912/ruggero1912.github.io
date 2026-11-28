@@ -3,7 +3,7 @@ layout: default
 ---
 
 <h1 class="article-title">{{ page.title }}</h1>
-<div style="margin-bottom: 30px;"><span class="post-meta">{{ page.date | date: "%-d %B %Y" }}</span>
+<div style="margin-bottom: 30px;"><span class="post-meta">{% if page.date_display %}{{ page.date_display }}{% else %}{{ page.date | date: "%-d %B %Y" }}{% endif %}</span>
     | 
     {% capture words %}
           {{ content | number_of_words | minus: 180 }}

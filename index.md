@@ -32,7 +32,7 @@ In November 2024 I started my PhD at the University of Pisa.
   {% for post in sorted-publications limit:3 %}
     <li>
           <a class="post-title h-entry u-url" href="{% if post.website %}{{post.website}}{% else %}{{ post.url }}{% endif %}">{{ post.title }}</a>
-        <span class="post-meta"> <span>{{ post.date | date: "%-d %B %Y" }}</span>
+        <span class="post-meta"> <span>{% if post.date_display %}{{ post.date_display }}{% else %}{{ post.date | date: "%-d %B %Y" }}{% endif %}</span>
             |
         {% if post.published_at %}
             published at {{ post.published_at }}

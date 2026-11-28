@@ -8,6 +8,7 @@ published_at: European Conference on Information Retrieval 2025
 image: /assets/images/publications/croqs.webp
 website: https://paciosoft.com/CroQS-benchmark/
 date: 2024-12-18
+priority: 5
 ---
 
 Query suggestion, a technique widely adopted in information retrieval, enhances system interactivity and the browsing experience of document collections. In cross-modal retrieval, many works have focused on retrieving relevant items from natural language queries, while few have explored query suggestion solutions.

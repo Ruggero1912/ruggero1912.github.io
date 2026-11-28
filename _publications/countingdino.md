@@ -8,6 +8,7 @@ published_at: Winter Conference on Applications of Computer Vision 2026
 image: /assets/images/publications/countingDINO-example.png
 website: https://paciosoft.com/CountingDINO/
 date: 2025-04-23
+priority: 2
 ---
 
 Class-agnostic counting (CAC) aims to estimate the number of objects in images without being restricted to predefined categories. However, while current exemplar-based CAC methods offer flexibility at inference time, they still rely heavily on labeled data for training, which limits scalability and generalization to many downstream use cases.

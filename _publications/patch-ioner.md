@@ -8,6 +8,7 @@ published_at: Computer Vision and Pattern Recognition 2026
 image: /assets/images/publications/patch-ioner.webp
 website: https://paciosoft.com/Patch-ioner/
 date: 2025-09-30
+priority: 1
 ---
 
 Zero-shot captioners are recently proposed models that utilize common-space vision-language representations to caption images without relying on paired image-text data. 

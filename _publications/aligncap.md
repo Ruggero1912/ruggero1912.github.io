@@ -8,6 +8,7 @@ image: /assets/images/publications/AlignCap.png
 website: https://paciosoft.com/AlignCap/
 date: 2026-11-01
 date_display: November 2026
+priority: 4
 ---
 
 We study the task of generating image captions from visual features without training on paired images, known as zero-shot or text-only captioning. Because contrastive models such as CLIP place visual and textual representations into distinct subspaces (the modality gap), text decoders trained purely on text cannot directly ingest visual features from the same contrastive space. To overcome this gap, existing methods rely on complex machinery, including external text memory banks, synthetic image generation, or iterative latent diffusion models.

@@ -9,10 +9,21 @@
 With a strong foundation in software engineering, coupled with expertise in deep learning, cloud computing, and data engineering, I am dedicated to leveraging technology to solve complex problems and drive innovation. --->
 
 
+<!--
 I am a passionate software engineer graduated in the Master's degree in Artificial Intelligence and Data Engineering at the University of Pisa.
-<!-- with a thesis titled *Advanced Query Suggestion for Interactive Text-to-Image Retrieval: A Novel Task and Benchmark*, focused on computer vision, multimodal AI and information retrieval. -->
- <!-- , following my Bachelor's degree in Computer Engineering from the same institution. --><br/> 
 With a strong foundation in computer engineering, coupled with expertise in deep learning, cloud computing, and data engineering, I am dedicated to leveraging technology to solve complex challenges and drive innovation.
+
+#### What I'm doing
+
+I am an associate researcher in multimodal Artificial Intelligence at CNR - ISTI, part of the Italian National Research Council.<br/>
+I am doing research in the field of image captioning, multi-modal information retrieval and multimodal AI in general.<br/>
+In November 2024 I started my PhD at the University of Pisa.
+-->
+
+I'm a PhD student at the University of Pisa and an associate researcher in multimodal AI at [CNR-ISTI](https://www.isti.cnr.it/), part of the Italian National Research Council. I'm also an Applied Scientist Intern at Amazon in Madrid.
+
+<!-- with a thesis titled *Advanced Query Suggestion for Interactive Text-to-Image Retrieval: A Novel Task and Benchmark*, focused on computer vision, multimodal AI and information retrieval. -->
+ <!-- , following my Bachelor's degree in Computer Engineering from the same institution. -->
 
 <!-- #### My interests
 
@@ -21,34 +32,43 @@ My main skill is **logical thinking**, and I like to apply it to software engine
 
 #### What I'm doing
 
-I am an associate researcher in multimodal Artificial Intelligence at CNR - ISTI, part of the Italian National Research Council.<br/>
-I am doing research in the field of image captioning, multi-modal information retrieval and multimodal AI in general.<br/>
-In November 2024 I started my PhD at the University of Pisa.
+I work on vision-language models, image captioning, and cross-modal information retrieval, with a focus on bridging the gap between visual representations and language.<br/>
+Before starting my PhD in November 2024, I completed my MSc in Artificial Intelligence and Data Engineering at the University of Pisa.
+
+## News 🔥
+
+- **November 2026:** I joined Amazon in Madrid as an Applied Scientist Intern!
+<!-- - **July 2026:** I attended ICVSS 2026. -->
+- **June 2026:** I presented [Patch-ioner](https://paciosoft.com/Patch-ioner/) at CVPR 2026 in Denver.
+- **March 2026:** I presented [CountingDINO](https://paciosoft.com/CountingDINO/) at WACV 2026 in Tucson.
+- **February 2026:** Won the Agents Hackathon HackaPizza 2.0 in Milan.
 
 ## Publications 📝
 
-<ul style="margin-left:0; list-style:none;">
-  {% assign sorted-publications = site.publications | sort: 'date' | reverse %}
+<div class="publications-container">
+  {% assign sorted-publications = site.publications | sort: 'priority' %}
   {% for post in sorted-publications limit:3 %}
-    <li>
-          <a class="post-title h-entry u-url" href="{% if post.website %}{{post.website}}{% else %}{{ post.url }}{% endif %}">{{ post.title }}</a>
-        <span class="post-meta"> <span>{% if post.date_display %}{{ post.date_display }}{% else %}{{ post.date | date: "%-d %B %Y" }}{% endif %}</span>
-            |
-        {% if post.published_at %}
-            published at {{ post.published_at }}
-            |
-        {% endif %}
+    <div class="pub-card">
+      <div class="pub-content">
+        <a class="pub-title h-entry u-url" href="{% if post.website %}{{ post.website }}{% else %}{{ post.url }}{% endif %}">{{ post.title }}</a>
+        <div class="pub-meta">
+          <span>{% if post.date_display %}{{ post.date_display }}{% else %}{{ post.date | date: "%-d %B %Y" }}{% endif %}</span>
+          {% if post.published_at %}
+            · <span class="pub-venue">{{ post.published_at }}</span>
+          {% endif %}
+        </div>
         {% if post.author %}
-            {{ post.author }}
-            |
+          <div class="pub-author">{{ post.author }}</div>
         {% endif %}
-         </span>
-        <br>
-    </li>
+      </div>
+      {% if post.image %}
+        <img src="{{ post.image | relative_url }}" alt="{{ post.title }}" class="pub-thumb" />
+      {% endif %}
+    </div>
   {% endfor %}
-</ul>
+</div>
 
-Visit the [publications](/publications) section for the complete list of articles.
+Visit the [publications](/publications) section or my [Google Scholar](https://scholar.google.com/citations?user=TYq7OZ4AAAAJ) profile for the complete list of articles.
 
 ## Projects 💻
 
@@ -74,6 +94,7 @@ It *implements* machine *learning techniques* for *questions classification*.
 - **More details:** [here]({{ '/projects/trainaround' | relative_url }})
 
 
+<!--
 ### Deep Learning: Road Status Classifier   📊🖼️🛤️
 - recognize roads' mantainance statuses
 - university project, made in team 
@@ -92,6 +113,9 @@ It *implements* machine *learning techniques* for *questions classification*.
 - IoT network (MQTT & CoAP)
 - nodes firmware (Contiki-NG based) 
 - server collecting and processing nodes' data 
+-->
+
+Visit the [projects](/projects) section for more projects.
 
 ## Blog 📝
 
@@ -228,4 +252,4 @@ Visit the [blog](/blog) section for the complete list of posts.
 </div>
 
 ## Contact Me 📬
-Feel free to reach out to me via email at [giacomo@paciosoft.com](mailto:giacomo@paciosoft.com) or connect with me on [LinkedIn](https://dronesimulator.it/r/my-linkedin).
+Feel free to reach out to me via email at [giacomo@paciosoft.com](mailto:giacomo@paciosoft.com) or connect with me on [LinkedIn](https://dronesimulator.it/r/my-linkedin) and [Google Scholar](https://scholar.google.com/citations?user=TYq7OZ4AAAAJ).

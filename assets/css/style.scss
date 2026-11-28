@@ -280,6 +280,25 @@ a.post-title{
     opacity: 0.8;
 }
 
+.pub-subtitle {
+    font-size: 0.95rem;
+    color: var(--font-color);
+    margin-bottom: 0.35rem;
+}
+
+.pub-excerpt {
+    margin-top: 0.5rem;
+    font-size: 0.9rem;
+    line-height: 1.45;
+    color: var(--font-color);
+    opacity: 0.9;
+}
+
+.pub-excerpt a {
+    font-weight: 600;
+    margin-left: 0.25rem;
+}
+
 .pub-thumb {
     width: 84px;
     height: 84px;
